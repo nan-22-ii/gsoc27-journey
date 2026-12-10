@@ -1,23 +1,36 @@
+def validate_input(user_input):
+    """
+    Validates the user input to ensure it is a non-negative integer.
+    """
 
-print("Welcome to multiplication table generator!")
+    user_input = user_input.strip()
 
-number = input("Enter a number to generate its multiplication table: ")
-number = number.strip()
-
-try:
-    if number == "":
+    if user_input == "":
         raise ValueError("Input cannot be empty.")
 
-    number = int(number)
+    try:
+        number = int(user_input)
+    except ValueError:
+        raise ValueError("Please enter a valid integer.")
 
     if number < 0:
         raise ValueError("Please enter a non-negative integer.")
+
+    return number
+
+
+print("Welcome to Multiplication Table Generator!")
+
+user_input = input("Enter a number to generate its multiplication table: ")
+
+try:
+    number = validate_input(user_input)
 
 except ValueError as e:
     print(f"Invalid input: {e}")
 
 else:
-    print(f"Multiplication table for {number}:")
+    print(f"\nMultiplication table for {number}:")
 
     for i in range(1, 11):
         print(f"{number} x {i} = {number * i}")
