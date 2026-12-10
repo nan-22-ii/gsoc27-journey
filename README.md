@@ -2,59 +2,114 @@
 
 Welcome to my GSoC 2027 preparation journey!
 
-I am a second-year Electronics and Computer Science engineering student
-working towards becoming an open-source contributor and applying for
-Google Summer of Code 2027.
+I am a second-year Electronics and Computer Science engineering student working towards becoming an open-source contributor and applying for **Google Summer of Code 2027**.
+
+This repository documents my learning progress, coding practice, projects, and open-source contribution journey.
 
 ## 🎯 My Goals
 
 - Strengthen my Python programming skills.
-- Learn Git and GitHub.
-- Improve Data Structures and Algorithms.
+- Build a strong foundation in Data Structures and Algorithms.
+- Learn Git and GitHub workflows.
 - Explore Artificial Intelligence and Machine Learning.
-- Understand open-source development.
+- Understand open-source development and collaboration.
+- Explore GSoC organizations and their projects.
 - Make meaningful contributions to open-source projects.
-- Prepare for GSoC 2027.
 
 ## 📚 What I Am Learning
 
-- Python
-- Git and GitHub
+### Python Programming
+- Python fundamentals
+- Variables, data types and operators
+- Conditional statements and loops
+- Functions, parameters and return values
+- Input validation and exception handling
+- Writing reusable and well-documented code
+- Beginner Python projects
+
+### Git and GitHub
+- Git fundamentals and version control
+- Repository creation and cloning
+- Staging, committing and pushing changes
+- Branching and merging
+- `.gitignore`
+- GitHub Skills: Introduction to GitHub
+
+### Upcoming Learning Areas
 - Data Structures and Algorithms
-- AI and Machine Learning
+- Artificial Intelligence and Machine Learning
 - Open-source contribution workflows
+- Working with real-world codebases
+
+## 💻 Python Practice Projects
+
+Here are some of the programs I have built while strengthening my Python fundamentals:
+
+| Project | Concepts Practised |
+|---|---|
+| BMI Calculator | Input handling, calculations |
+| Grade Calculator | Conditional statements, validation |
+| Leap Year Checker | Functions, Boolean logic |
+| Multiplication Table | Loops, functions |
+| Prime Checker | Loops, mathematical logic |
+| Star Pattern Printer | Nested loops, functions |
+| Tip Splitter | Arithmetic, input handling |
 
 ## 📂 Repository Structure
 
 ```text
 gsoc27-journey/
 │
+├── .gitignore
 ├── README.md
-└── hello.py
+├── hello.py
+├── BMI_calculator.py
+├── grade_calculator.py
+├── leap_yrs_checker.py
+├── Multiplication_table.py
+├── prime_checker.py
+├── star_pattern_printer.py
+└── tip_splitter.py
 ```
 
-## 🐍 First Python Program
+## 🌱 My Learning Progress
 
-My first Python program is in `hello.py`.
+### Python
+- [x] Learn Python fundamentals
+- [x] Practise conditional statements and loops
+- [x] Practise input validation and exception handling
+- [x] Learn functions and parameters
+- [x] Understand return statements and variable scope
+- [x] Practise docstrings
+- [x] Build beginner Python programs
+- [ ] Strengthen problem-solving skills
+- [ ] Learn intermediate Python concepts
 
-To run it:
+### Git and GitHub
+- [x] Install and configure Git
+- [x] Create a GitHub repository
+- [x] Clone a repository
+- [x] Make commits and push changes
+- [x] Practise Git branching and merging
+- [x] Complete GitHub Skills: Introduction to GitHub
+- [x] Add a Python `.gitignore`
+- [ ] Learn pull requests and code reviews
+- [ ] Practise collaborating on repositories
 
-```bash
-python hello.py
-```
-
-## 📈 Progress Tracker
-
-- [x] Create GitHub repository
-- [x] Clone repository
-- [x] Write first Python program
-- [x] Make first Git commit
-- [x] Push code to GitHub
-- [ ] Strengthen Python fundamentals
-- [ ] Learn intermediate Git and GitHub
-- [ ] Explore GSoC organizations
+### Open Source and GSoC
+- [ ] Understand open-source contribution workflows
+- [ ] Explore GSoC 2027 organizations
+- [ ] Identify suitable projects
 - [ ] Make my first open-source contribution
+- [ ] Interact with project communities
+- [ ] Work towards a strong GSoC application
+
+## 📈 My Approach
+
+I believe in learning by doing.
+
+I am documenting my progress, practising consistently, building small projects, and gradually working towards contributing to real-world open-source projects.
 
 ---
 
-**Starting small, learning consistently, and building towards GSoC 2027!**
+**Starting small, learning consistently, and building towards GSoC 2027! 🚀**
