@@ -48,7 +48,7 @@ def remove_task():
 
     try:
         task_number = int(input("Enter task number to remove: "))
-
+ 
         if 1 <= task_number <= len(tasks):
             removed_task = tasks.pop(task_number - 1)
             print(f"'{removed_task['title']}' removed successfully!")
