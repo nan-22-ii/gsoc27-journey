@@ -7,11 +7,15 @@ def load_tasks():
             return json.load(file)
     except FileNotFoundError:
         return []
+    except json.JSONDecodeError:
+        print("Saved task file is invalid. Starting with an empty task list.")
+        return []
 
 tasks = load_tasks()
 
 def save_tasks():
-    with open(data_file, "w", encoding)
+    with open(data_file, "w", encoding="utf-8") as file:
+        json.dump(tasks, file, indent=4)
 
 print("===== TO-DO MANAGER =====")
 print("Welcome to your Task Manager!")
@@ -29,6 +33,8 @@ def add_task():
         "title": task,
         "completed": False
     })
+
+    save_tasks()
 
     print(f"Task '{task}' added successfully!")
 
@@ -63,6 +69,7 @@ def remove_task():
  
         if 1 <= task_number <= len(tasks):
             removed_task = tasks.pop(task_number - 1)
+            save_tasks()
             print(f"'{removed_task['title']}' removed successfully!")
         else:
             print("Invalid task number.")
@@ -90,6 +97,7 @@ def mark_task_completed():
                 print("This task is already completed!")
             else:
                 selected_task["completed"] = True
+                save_tasks()
                 print(f"'{selected_task['title']}' marked as completed!")
 
         else:
