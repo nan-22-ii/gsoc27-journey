@@ -1,5 +1,17 @@
+import json
 
-tasks = []
+data_file = "tasks.json"
+def load_tasks():
+    try:
+        with open(data_file, "r", encoding="utf-8") as file:
+            return json.load(file)
+    except FileNotFoundError:
+        return []
+
+tasks = load_tasks()
+
+def save_tasks():
+    with open(data_file, "w", encoding)
 
 print("===== TO-DO MANAGER =====")
 print("Welcome to your Task Manager!")
