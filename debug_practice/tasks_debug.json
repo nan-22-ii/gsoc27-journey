@@ -1,0 +1,30 @@
+[
+    {
+        "title": "water",
+        "completed": false
+    },
+    {
+        "title": "drink",
+        "completed": false
+    },
+    {
+        "title": "today",
+        "completed": false
+    },
+    {
+        "title": "study python",
+        "completed": true
+    },
+    {
+        "title": "practice dsa",
+        "completed": false
+    },
+    {
+        "title": "learn git",
+        "completed": false
+    },
+    {
+        "title": "bfgbn",
+        "completed": false
+    }
+]
