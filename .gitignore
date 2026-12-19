@@ -28,3 +28,6 @@ tempCodeRunnerFile.py
 
 
 tasks.json
+
+__pycache__/
+*.pyc
