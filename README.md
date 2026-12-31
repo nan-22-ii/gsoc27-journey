@@ -155,3 +155,24 @@ I am documenting my progress, practising consistently, building small projects, 
 ---
 
 **Starting small, learning consistently, and building towards GSoC 2027! 🚀**
+## Day 16 - Big-O and Recursion
+
+### Fibonacci Performance Comparison
+
+Input: n = 30
+
+| Algorithm | Execution Time |
+|---|---:|
+| Naive Recursive Fibonacci | 0.163143 seconds |
+| Memoized Fibonacci | 0.0000525 seconds |
+
+Memoization significantly improves performance by storing
+previously calculated Fibonacci values.
+
+### Concepts Learned
+- Time and space complexity
+- Big-O notation
+- Recursion and base cases
+- Recursive factorial and Fibonacci
+- Memoization using functools.cache
+- Performance measurement using timeit
