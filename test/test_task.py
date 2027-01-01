@@ -18,7 +18,7 @@ def test_task_output():
 
     result = task.output()
 
-    assert result == "Wrong expected result"
+    assert result == "Task: Learn pytest, Status: Not Completed"
 def test_task_to_dict():
     task = Task("Practise Python")
     task.mark_completed()
